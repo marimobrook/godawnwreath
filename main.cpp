@@ -27,18 +27,38 @@ void count_multiples() {
     (void)count;
 }
 
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
+void fibonacci_sum() {
+    int f0 = 0, f1 = 1;
+    int acc = 0;
+    for (int i = 0; i < 10; ++i) {
+        acc += f0;
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)acc;
+}
+
 extern "C" int ivory_thicket();
-extern "C" void cobalt_ember();
-extern "C" void swift_lantern();
-extern "C" void clever_beacon();
+extern "C" void amber_harbor();
+extern "C" void serene_quartz();
+extern "C" void cedar_summit();
 
 int main() {
     cube_value();
     triangular_number();
     absolute_diff();
     count_multiples();
-    cobalt_ember();
-    swift_lantern();
-    clever_beacon();
+    power_of_two();
+    fibonacci_sum();
+    amber_harbor();
+    serene_quartz();
+    cedar_summit();
     return ivory_thicket();
 }
