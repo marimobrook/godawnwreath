@@ -19,20 +19,6 @@ void absolute_diff() {
     (void)diff;
 }
 
-void count_multiples() {
-    int count = 0;
-    for (int i = 1; i <= 100; ++i) {
-        if (i % 7 == 0) count += 1;
-    }
-    (void)count;
-}
-
-void power_of_two() {
-    unsigned int n = 64u;
-    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
-    (void)is_power;
-}
-
 void fibonacci_sum() {
     int f0 = 0, f1 = 1;
     int acc = 0;
@@ -46,19 +32,15 @@ void fibonacci_sum() {
 }
 
 extern "C" int ivory_thicket();
-extern "C" void amber_harbor();
-extern "C" void serene_quartz();
-extern "C" void cedar_summit();
+extern "C" void golden_willow();
+extern "C" void prime_haven();
 
 int main() {
     cube_value();
     triangular_number();
     absolute_diff();
-    count_multiples();
-    power_of_two();
     fibonacci_sum();
-    amber_harbor();
-    serene_quartz();
-    cedar_summit();
+    golden_willow();
+    prime_haven();
     return ivory_thicket();
 }
